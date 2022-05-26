@@ -16,7 +16,7 @@ This is a classname that is unique to the listed products
 """
 
 for product in soup.find_all("div", class_="one-fourth"):
-    title = product.find("span", class_="title")
+    product_title = product.find("span", class_="title").text
     link = product.find("a", class_="product-info__caption")['href']
 
     """
@@ -36,7 +36,7 @@ for product in soup.find_all("div", class_="one-fourth"):
     The ingredients are contained in a detail page(link obtained above). The code for that is written ina function in a separate file.
     This function is imported and called below
     """
-    detailPage(formatted_links, title)
+    detailPage(formatted_links, product_title)
 closeFile()
 
 
