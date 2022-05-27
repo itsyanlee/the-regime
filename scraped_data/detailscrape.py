@@ -13,6 +13,7 @@ def detailPage(formatted_links, product_title):
     html = response.content
     soup = bs(html, "lxml")
 
+
     details = soup.find("div", class_="two-fifths")
 
     title = details.find("div", class_="rte").text
@@ -26,7 +27,7 @@ def detailPage(formatted_links, product_title):
     that number to -1 which is the last element in the div"""
     ingredients = title[ingredient_index:-1]
 
-    # csv_writer.writerow([product_title, formatted_links, ingredients])
+    csv_writer.writerow([product_title, formatted_links, ingredients])
     print(product_title)
     print(formatted_links)
     print(ingredients)
