@@ -16,7 +16,7 @@ def details(split_link, title):
 
     ingredients = soup.find("span", class_="metafield-multi_line_text_field").text
     ingredients[10:-1]
-    print("ingredients", ingredients.text)
+    print("ingredients", ingredients)
 
     csv_writer.writerow([title, split_link, ingredients])
     
