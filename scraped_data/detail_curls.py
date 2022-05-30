@@ -14,7 +14,8 @@ def details(split_link, title):
     html = response.content
     soup = bs(html, "lxml")
 
-    ingredients = soup.find("span", class_="metafield-multi_line_text_field")
+    ingredients = soup.find("span", class_="metafield-multi_line_text_field").text
+    ingredients[10:-1]
     print("ingredients", ingredients.text)
 
     csv_writer.writerow([title, split_link, ingredients])
