@@ -6,9 +6,11 @@ csv_file = open("products.csv", 'w')
 csv_writer = csv.writer(csv_file)
 item = 1
 
+def initcsv():
+    csv_writer.writerow(['product_title', 'formatted_links','ingredients'])
+
 
 def detailPage(formatted_links, product_title):
-    csv_writer.writerow(['product_title', 'formatted_links','ingredients'])
     response = requests.get(formatted_links)
     html = response.content
     soup = bs(html, "lxml")

@@ -1,12 +1,13 @@
 import csv
 from bs4 import BeautifulSoup as bs
 import requests
-from curls_waves_detailpage import details, closeFile
+from curls_waves_detailpage import details, closeFile, initcsv
 
 page = 1
 """
 A simple way to scrape multiple webpages using an f string and a counter variable
 """
+initcsv()
 while page != 2:
     url = f"https://naturalhair.org/collections/curls-waves-naturals?page={page}"
     response = requests.get(url)

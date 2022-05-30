@@ -6,8 +6,10 @@ import requests
 csv_file = open("taliawajid.csv", 'w')
 csv_writer = csv.writer(csv_file)
 
-def details(formatted_link, product_title):
+def initcsv():
     csv_writer.writerow(['product_title', 'formatted_link','ingredients'])
+
+def details(formatted_link, product_title):
 
     response = requests.get(formatted_link)
     html = response.content

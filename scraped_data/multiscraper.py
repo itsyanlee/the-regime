@@ -1,8 +1,7 @@
 import csv
 from bs4 import BeautifulSoup as bs
 import requests
-from detailscrape import detailPage, closeFile
-
+from detailscrape import detailPage, closeFile, initcsv
 # The Base URL for Mielle organics that contains a list of hair products
 url = f"https://mielleorganics.com/collections/hair"
 response = requests.get(url)
@@ -14,6 +13,7 @@ soup = bs(html, "lxml")
 The for loop defines a variable called product, which searches for a div with a classname of one-fourth
 This is a classname that is unique to the listed products
 """
+initcsv()
 
 for product in soup.find_all("div", class_="one-fourth"):
     product_title = product.find("span", class_="title").text
