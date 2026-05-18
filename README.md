@@ -33,4 +33,5 @@ The textured hair care market is fragmented and hard to navigate. Consumers ofte
 
 ## Built By
 
-Yan Lawrence & Paula Wambi — co-founders of THE REGIME (2020–2023)
+Co-founders: Yan Lawrence & Paula Wambi
+Contributors: CoderLawe, Attahsosah (engineering interns)
